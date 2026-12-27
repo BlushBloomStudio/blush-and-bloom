@@ -1,0 +1,462 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blush & Bloom</title>
+<style>
+    .order-btn {
+    display: inline-block;
+    background: #49313D;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.order-btn:hover {
+    background: #B76E79;
+    transform: translateY(-3px);
+}
+.card {
+    overflow: hidden;
+    padding: 15px;
+    background: #49313D;
+    border-radius: 15px;
+    border: 1px solid #C5A46D;
+    min-height: 340px;
+}
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+.card h3 {
+    color: #b95e80;
+}
+
+.card p {
+    color: #B76E79;
+    font-weight: bold;
+}
+ 
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, serif;
+            background: #fff8fa;
+            color: #49333b;
+        }
+
+        header {
+            background: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header h2 {
+            color: #c66e8e;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #49333b;
+            margin-left: 20px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: #f9dce6;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            color: #a84f72;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background: #b95e80;
+            color: white;
+            padding: 13px 28px;
+            border-radius: 25px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .products {
+            padding: 65px 8%;
+            text-align: center;
+        }
+
+        .products h2 {
+            color: #a84f72;
+            margin-bottom: 30px;
+            font-size: 32px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            width: 230px;
+            box-shadow: 0 5px 20px #e8cbd5;
+        }
+
+        .card .emoji {
+            font-size: 65px;
+            margin-bottom: 15px;
+        }
+         .card h3 {
+            margin-bottom: 10px;
+            color: #49313D;
+        }
+
+        .card p {
+            color: #b95e80;
+        }
+
+        footer {
+            background: #a84f72;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+/* LUXURY DESIGN */
+
+body {
+    background: #fff8fa;
+    color: #49313D;
+}
+
+header {
+    border-bottom: 1px solid #ead5dc;
+    padding: 25px 8%;
+    box-shadow: 0 3px 15px #e9c6d230;
+}
+
+header h2 {
+    letter-spacing: 2px;
+    font-size: 27px;
+}
+
+nav a {
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #B76E79;
+}
+
+.hero {
+    background: linear-gradient(
+        135deg,
+        #FCE8EF,
+        #F3D5DF,
+        #E9C6D2
+    );
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    letter-spacing: 2px;
+    font-size: 52px;
+    text-shadow: 1px 2px 5px #ffffff;
+}
+
+.btn {
+    background: #49313D;
+    border: 1px solid #C5A46D;
+    transition: 0.3s;
+    letter-spacing: 1px;
+}
+
+.btn:hover {
+    background: #B76E79;
+    transform: translateY(-3px);
+}
+
+.card {
+    border: 1px solid #ead5dc;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px #d9b7c5;
+}
+
+.products h2 {
+    letter-spacing: 2px;
+}
+
+footer {
+    background: #49313D;
+    border-top: 3px solid #C5A46D;
+}
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 25px;
+    padding: 25px 20px;
+    width: 280px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card-inner {
+    background: #49313D;
+    border-radius: 25px;
+    padding: 20px 18px 25px 18px;
+    width: 100%;
+    margin-bottom: 18px;
+}
+.card-inner img {
+    width: 100% !important;
+    height: 260px !important;
+    object-fit: cover !important;
+    object-position: top;
+    border-radius: 15px;
+}
+
+.card-inner h3 {
+    color: #ffffff !important;
+    font-family: 'Georgia', serif !important;
+    font-size: 19px !important;
+    margin: 15px 0 5px 0 !important;
+}
+
+.card-inner p {
+    color: #f3d6dc !important;
+    font-family: 'Georgia', serif !important;
+    font-size: 16px !important;
+    margin: 0 !important;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        padding: 15px 10px;
+        gap: 10px;
+        height: auto;
+        .products h2 {
+    font-size: 30px;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+    } 
+
+    nav {
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+}
+#products h2 {
+    font-size: 28px;
+    color: #49313D;
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 35px;
+    letter-spacing: 2px;
+}
+@media (max-width: 600px) {
+    .card {
+        width: 90%;
+        max-width: 350px;
+    }
+}
+@media (max-width: 600px) {
+    .order-btn {
+        padding: 14px 35px;
+        font-size: 18px;
+        font-weight: bold;
+        border-radius: 30px;
+    }
+}
+.contact-us {
+    text-align: center;
+    padding: 40px 20px;
+    background: #f3dce3;
+}
+
+.contact-us h2 {
+    font-size: 32px;
+    color: #49313D;
+    margin-bottom: 15px;
+}
+
+.contact-us p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+</style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Blush & Bloom 🌸</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Collection</a>
+            <a href="#contact-us">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Welcome to Blush & Bloom</h1>
+        <p>Discover elegance in every style.</p>
+        <a href="#products" class="btn">Explore Collection</a>
+    </section>
+    <style>
+    .reviews {
+    padding: 40px 20px 15px;
+    text-align: center;
+}
+
+.reviews h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.review-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.review-card {
+    background: #49313D;
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+    width: 220px;
+    line-height: 1.6;
+}
+
+.review-card h3 {
+    margin-bottom: 8px;
+}
+.stars {
+    color: #C5A46D;
+    margin-bottom: 10px;
+}
+</style>
+<section class="reviews" id="reviews">
+    <h2>What Our Customers Say</h2>
+
+    <div class="review-container">
+        <div class="review-card">
+            <h3>Ayesha</h3>
+            <p class="stars">★★★★★</p>
+            <p>Beautiful dress and amazing quality!</p>
+        </div>
+
+        <div class="review-card">
+            <h3>Fatima</h3>
+            <p class="stars">★★★★★</p>
+            <p>Excellent service and beautiful collection.</p>
+        </div>
+
+        <div class="review-card">
+            <h3>Hania</h3>
+            <p class="stars">★★★★★</p>
+            <p>Really happy with my purchase!</p>
+        </div>
+    </div>
+</section>
+
+    <section class="products" id="products">
+        <h2>Our Collection</h2>
+
+    <div class="cards">
+
+            <div class="card">
+                <div class="card-inner">
+                    <img src="images/elegent.jpg" alt="Elegant Dresses">
+                    <h3>Elegant Dresses</h3>
+                    <p>Rs. 3,500</p>
+                </div>
+                <a href="https://wa.me/923055734305" class="order-btn" target="_blank">Order Now</a>
+            </div>
+
+            <div class="card">
+                <div class="card-inner">
+                    <img src="images/casual.jpg" alt="Casual Wear">
+                    <h3>Casual Wear</h3>
+                    <p>Rs. 2,500</p>
+                </div>
+                <a href="https://wa.me/923055734305" class="order-btn" target="_blank">Order Now</a>
+            </div>
+
+            <div class="card">
+                <div class="card-inner">
+                    <img src="images/party.jpg" alt="Party Wear">
+                    <h3>Party Wear</h3>
+                    <p>Rs. 5,000</p>
+                </div>
+                <a href="https://wa.me/923055734305" class="order-btn" target="_blank">Order Now</a>
+            </div>
+
+        </div>
+
+    </section>
+<section class="contact-us" id="contact-us">
+    <h2>Contact Us</h2>
+    <p>Have a question? We'd love to hear from you!</p>
+    <a href="https://wa.me/923055734305"
+       class="order-btn" target="_blank">
+       WhatsApp Us
+    </a>
+</section>
+    <footer id="contact">
+    <p>Blush & Bloom 🌸</p>
+    <p>Made with Love 💗</p>
+    <p>© 2026 Blush & Bloom. All rights reserved.</p>
+</footer>
+    </footer>
+
+</body>
+</html>
